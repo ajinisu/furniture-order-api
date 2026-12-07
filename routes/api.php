@@ -8,3 +8,4 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 Route::post('/calculate-shipping-date', [OrderController::class, 'calculateShippingDate']);
+Route::apiResource('orders', OrderController::class);
